@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathways to Prosperity | Economic Development Perspectives</title>
+    <meta name="description" content="Exploring the core pillars of economic development: structural transformation, human capital, and robust institutional frameworks.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="20" x2="12" y2="10"></line>
+                    <line x1="18" y1="20" x2="18" y2="4"></line>
+                    <line x1="6" y1="20" x2="6" y2="16"></line>
+                </svg>
+                <span>Development<span class="highlight">Econ</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#overview" class="nav-link">Overview</a>
+                <a href="#structural" class="nav-link">Structural Shift</a>
+                <a href="#human-capital" class="nav-link">Human Capital</a>
+                <a href="#institutions" class="nav-link">Institutions</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay (Hidden by default) -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#overview" class="mobile-link">Overview</a>
+        <a href="#structural" class="mobile-link">Structural Shift</a>
+        <a href="#human-capital" class="mobile-link">Human Capital</a>
+        <a href="#institutions" class="mobile-link">Institutions</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="overview">
+        <div class="container hero-container">
+            <div class="hero-content fade-in">
+                <div class="badge">A Macro Perspective</div>
+                <h1 class="hero-title">Pathways to Global <span class="text-gradient">Prosperity</span></h1>
+                <p class="hero-subtitle">
+                    Economic development is more than GDP growth. It is the structural transformation of economies, the accumulation of human capital, and the evolution of robust institutions that elevate living standards globally.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div class="stat-value"><span class="counter" data-target="8.4">0</span>B</div>
+                        <div class="stat-label">Global Population</div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <div class="stat-value">$<span class="counter" data-target="105">0</span>T</div>
+                        <div class="stat-label">Global GDP (Nominal)</div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <div class="stat-value"><span class="counter" data-target="9.2">0</span>%</div>
+                        <div class="stat-label">Extreme Poverty Rate</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual glass-panel fade-in delay-2">
+                <!-- Abstract Data Visualization representation -->
+                <div class="chart-container">
+                    <div class="chart-header">
+                        <h3>Global Productivity Growth (1990-2025)</h3>
+                        <span class="chart-badge">+214% Trend</span>
+                    </div>
+                    <div class="line-chart">
+                        <svg viewBox="0 0 400 200" preserveAspectRatio="none" class="chart-svg">
+                            <!-- Grid lines -->
+                            <line x1="0" y1="40" x2="400" y2="40" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                            <line x1="0" y1="80" x2="400" y2="80" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                            <line x1="0" y1="120" x2="400" y2="120" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                            <line x1="0" y1="160" x2="400" y2="160" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                            
+                            <!-- Area Fill -->
+                            <path d="M 0 180 Q 50 160 100 150 T 200 110 T 300 70 T 400 30 L 400 200 L 0 200 Z" fill="url(#gradient-area)" class="chart-area" />
+                            
+                            <!-- Line -->
+                            <path d="M 0 180 Q 50 160 100 150 T 200 110 T 300 70 T 400 30" fill="none" stroke="var(--primary-color)" stroke-width="3" stroke-linecap="round" class="chart-line" />
+                            
+                            <!-- Data Points -->
+                            <circle cx="100" cy="150" r="4" fill="var(--bg-card)" stroke="var(--primary-color)" stroke-width="2" class="data-point" />
+                            <circle cx="200" cy="110" r="4" fill="var(--bg-card)" stroke="var(--primary-color)" stroke-width="2" class="data-point" />
+                            <circle cx="300" cy="70" r="4" fill="var(--bg-card)" stroke="var(--primary-color)" stroke-width="2" class="data-point" />
+                            <circle cx="400" cy="30" r="4" fill="var(--bg-card)" stroke="var(--accent-cyan)" stroke-width="2" class="data-point pulse" />
+                            
+                            <!-- Defs for Gradient -->
+                            <defs>
+                                <linearGradient id="gradient-area" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="var(--primary-color)" stop-opacity="0.3" />
+                                    <stop offset="100%" stop-color="var(--bg-color)" stop-opacity="0" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#structural" aria-label="Scroll down">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- Section 1: Structural Shift -->
+    <section id="structural" class="section">
+        <div class="container section-container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">The Structural <span class="highlight">Shift</span></h2>
+                <div class="title-underline"></div>
+                <p class="section-lead">The classic Lewis model defines development as the reallocation of labor from low-productivity agriculture to high-productivity manufacturing and services. This dual-sector transition is the engine of rapid economic growth.</p>
+            </div>
+
+            <div class="grid-2-col">
+                <div class="content-block fade-up">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                    </div>
+                    <h3>Industrialization & Productivity</h3>
+                    <p>Historically, manufacturing has demonstrated unconditionally convergent labor productivity. Moving workers off the farm and into the factory creates immediate output gains, driving urbanization and the accumulation of physical capital.</p>
+                    
+                    <ul class="feature-list">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Economies of scale</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Technological spillover</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Export-led growth models</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="visual-pane glass-panel fade-up delay-1">
+                    <h4 class="chart-title">Labor Distribution Trajectory</h4>
+                    <!-- Bar Chart via CSS -->
+                    <div class="bar-chart-container">
+                        <div class="bar-group">
+                            <div class="bar-labels">
+                                <span>Low Income</span>
+                            </div>
+                            <div class="bars">
+                                <div class="bar agriculture" style="--bar-width: 60%;" data-tooltip="Agriculture: 60%"></div>
+                                <div class="bar industry" style="--bar-width: 15%;" data-tooltip="Industry: 15%"></div>
+                                <div class="bar services" style="--bar-width: 25%;" data-tooltip="Services: 25%"></div>
+                            </div>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-labels">
+                                <span>Middle Income</span>
+                            </div>
+                            <div class="bars">
+                                <div class="bar agriculture" style="--bar-width: 25%;" data-tooltip="Agriculture: 25%"></div>
+                                <div class="bar industry" style="--bar-width: 30%;" data-tooltip="Industry: 30%"></div>
+                                <div class="bar services" style="--bar-width: 45%;" data-tooltip="Services: 45%"></div>
+                            </div>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-labels">
+                                <span>High Income</span>
+                            </div>
+                            <div class="bars">
+                                <div class="bar agriculture" style="--bar-width: 3%;" data-tooltip="Agriculture: 3%"></div>
+                                <div class="bar industry" style="--bar-width: 22%;" data-tooltip="Industry: 22%"></div>
+                                <div class="bar services" style="--bar-width: 75%;" data-tooltip="Services: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="chart-legend">
+                            <div class="legend-item"><span class="swatch agriculture-color"></span> Agriculture</div>
+                            <div class="legend-item"><span class="swatch industry-color"></span> Industry</div>
+                            <div class="legend-item"><span class="swatch services-color"></span> Services</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Human Capital -->
+    <section id="human-capital" class="section alt-bg">
+        <div class="container section-container">
+            <div class="section-header fade-up">
+                <h2 class="section-title"><span class="highlight">Human</span> Capital</h2>
+                <div class="title-underline"></div>
+                <p class="section-lead">Long-run endogenous growth is driven by ideas and innovation. This requires immense investment in humanity: primarily through robust health systems and quality education.</p>
+            </div>
+
+            <div class="grid-3-col">
+                <div class="card glass-panel fade-up">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                        </svg>
+                    </div>
+                    <h3>Healthcare Infrastructure</h3>
+                    <p>A healthy workforce is a productive workforce. Reductions in child mortality and managing endemic diseases directly correlate with increased GDP per capita and foreign direct investment.</p>
+                </div>
+                
+                <div class="card glass-panel fade-up delay-1">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                    </div>
+                    <h3>Educational Attainment</h3>
+                    <p>Moving from primary to secondary and tertiary education shifts an economy toward the technological frontier, enabling adaptation of foreign tech and indigenous innovation.</p>
+                </div>
+                
+                <div class="card glass-panel fade-up delay-2">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3>The Demographic Dividend</h3>
+                    <p>When fertility rates drop, the ratio of working-age adults to dependents surges. If paired with job creation, this provides a massive but temporary window for accelerated economic growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Institutions -->
+    <section id="institutions" class="section">
+        <div class="container section-container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">The Role of <span class="highlight">Institutions</span></h2>
+                <div class="title-underline"></div>
+                <p class="section-lead">Capital and labor alone cannot explain extreme disparities in wealth. "Institutions are the rules of the game in a society" (North, 1990) and are the fundamental cause of long-run economic growth.</p>
+            </div>
+
+            <div class="grid-2-col reverse-layout">
+                <div class="visual-pane glass-panel fade-up">
+                    <div class="matrix-container">
+                        <div class="quadrant q-top-left">
+                            <span class="q-label">Extractive Economics<br>& Inclusive Politics</span>
+                            <span class="q-sub">(Unstable Transition)</span>
+                        </div>
+                        <div class="quadrant q-top-right active-q">
+                            <div class="q-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                                </svg>
+                            </div>
+                            <span class="q-label">Inclusive Economics<br>& Inclusive Politics</span>
+                            <span class="q-sub">Sustained Prosperity</span>
+                        </div>
+                        <div class="quadrant q-bottom-left ext-q">
+                            <span class="q-label">Extractive Economics<br>& Extractive Politics</span>
+                            <span class="q-sub">Poverty Trap</span>
+                        </div>
+                        <div class="quadrant q-bottom-right">
+                            <span class="q-label">Inclusive Economics<br>& Extractive Politics</span>
+                            <span class="q-sub">(Authoritarian Growth)</span>
+                        </div>
+                        
+                        <!-- Axis Labels -->
+                        <div class="axis-y-label">Economic Institutions</div>
+                        <div class="axis-x-label">Political Institutions</div>
+                    </div>
+                </div>
+
+                <div class="content-block fade-up delay-1">
+                    <h3>Property Rights & Contracts</h3>
+                    <p>Without secure property rights and unbiased enforcement of contracts, individuals will not invest, innovate, or engage in complex trade. Extractive institutions centralize wealth and inhibit the creative destruction necessary for growth.</p>
+                    
+                    <div class="stat-row mt-4">
+                        <div class="mini-stat">
+                            <div class="mini-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="m-0">Rule of Law</h4>
+                                <span class="text-sm sub-text">Protects investment & IP</span>
+                            </div>
+                        </div>
+                        <div class="mini-stat">
+                            <div class="mini-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="m-0">Market Entry</h4>
+                                <span class="text-sm sub-text">Busts monopolies, spurs competition</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="20" x2="12" y2="10"></line>
+                    <line x1="18" y1="20" x2="18" y2="4"></line>
+                    <line x1="6" y1="20" x2="6" y2="16"></line>
+                </svg>
+                <span>Development<span class="highlight">Econ</span></span>
+            </div>
+            <p class="footer-text">Built for economic analysis and strategic development planning. Data representations are illustrative.</p>
+            <div class="footer-links">
+                <a href="#overview">Overview</a>
+                <a href="#structural">Structural</a>
+                <a href="#human-capital">Human Capital</a>
+                <a href="#institutions">Institutions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
